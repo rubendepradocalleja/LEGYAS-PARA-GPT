@@ -1,0 +1,11 @@
+<Project>
+	<ItemGroup>
+		<!-- EVITAR DUPLICADO: existe Dbhelper.cs en raíz y Contabilidad/Dbhelper.cs con el MISMO namespace/clase -->
+		<Compile Remove="Contabilidad\Dbhelper.cs" />
+
+		<!-- Blindaje extra (por si alguien arrastra fuentes dentro de bin/obj al repo) -->
+		<Compile Remove="**\bin\**\*.cs" />
+		<Compile Remove="**\obj\**\*.cs" />
+		<Compile Remove="**\.vs\**\*.cs" />
+	</ItemGroup>
+</Project>

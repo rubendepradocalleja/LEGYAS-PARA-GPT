@@ -1,0 +1,57 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "LEGYAS/1.0.0": {
+        "dependencies": {
+          "System.Data.Odbc": "10.0.1",
+          "System.Data.OleDb": "10.0.1"
+        },
+        "runtime": {
+          "LEGYAS.dll": {}
+        }
+      },
+      "System.Data.Odbc/10.0.1": {
+        "runtime": {
+          "lib/netstandard2.0/System.Data.Odbc.dll": {
+            "assemblyVersion": "10.0.0.1",
+            "fileVersion": "10.0.125.57005"
+          }
+        }
+      },
+      "System.Data.OleDb/10.0.1": {
+        "runtime": {
+          "lib/netstandard2.0/System.Data.OleDb.dll": {
+            "assemblyVersion": "10.0.0.1",
+            "fileVersion": "10.0.125.57005"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LEGYAS/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.Data.Odbc/10.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Zv6r39VPjJQ1Wf2QqYugTrPKNHZB/qV3WTgBsEf7EPQ5Nytgst0q7SMh+3rXFlLPVQ9/fnD3/02aLqKHh6zKmg==",
+      "path": "system.data.odbc/10.0.1",
+      "hashPath": "system.data.odbc.10.0.1.nupkg.sha512"
+    },
+    "System.Data.OleDb/10.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/bjlZtqhuiVISOdm/6rTDDDgSkLxzNVgjay1QYxBqilKG9YQ7UCBwTmUoGErxAEUr6DYn3PBKqjiFwDbzu8lzg==",
+      "path": "system.data.oledb/10.0.1",
+      "hashPath": "system.data.oledb.10.0.1.nupkg.sha512"
+    }
+  }
+}

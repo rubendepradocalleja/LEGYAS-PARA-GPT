@@ -1,0 +1,811 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AgendaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AuditoriaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Bancos\BancoEditDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Bancos\BancosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Bancos\BancosHubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Bancos\MandatoEditDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Bancos\MandatosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clientes\AltaClienteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AltaDocumentoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AltaEmpresaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Backup\BackupForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clientes\ClientePickerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clientes\CuentaClienteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clientes\Comercial\ComercialActividadDiariaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clientes\Comercial\ComercialAnalisisBeneficioForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clientes\Comercial\ComercialInventarioValoradoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clientes\Comercial\ComercialObjetivosStockForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clientes\Comercial\ComercialOperacionEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clientes\Comercial\ComercialOperacionesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clientes\Comercial\ComercialVentaRapidaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Compat\DynModuleShimForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Compat\LegyasNamespaceShim_Core.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Compat\LegyasNamespaceShim_Recambios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Compat\LegyasNamespaceShim_Taller.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ConfiguracionFiscalForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\AsientoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\AsientoManualForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\AsientosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\AutoAsientosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\AutoContabilizacionConfigForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\BalanceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\DepartamentosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\DiarioComprobacionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\DiarioContableForm.Bloqueo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\DiarioContableForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\EjerciciosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\ExtractosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\IvaListadoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\LibrosIvaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\MayorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\PlanCuentasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\PreAsientosPendientesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\PyGDepartamentoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\PyGForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Contabilidad\SumasSaldosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Core\LegyasModuleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DiarioForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Expedientes\AltaExpedienteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AltaPlantillaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\AlbaranBorradorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\AlbaranBorradorForm.Facturar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\AlbaranesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\EnviosFiscalesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\EnviosFiscalesForm.MultiEmpresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\EnviosFiscalesForm.Procesar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\FacturaBorradorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\FacturaDuplicarForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\FacturaEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\FacturasAgrupadasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\FacturasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\FacturasPorLineasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\FacturasPrintListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\FiscalEmpresaConfigForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\FiscalLogsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\FiscalWorkerMonitorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\RectificarFacturaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\SupportCenterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\UltimosErroresFiscalesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Facturacion\UltimosErroresFiscalesForm.MultiEmpresa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\ParametrosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Import\ImportTarifasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="InicioForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Legacy\GenericLegacyPlaceholderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Legacy\LegacyCommandPaletteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Legacy\LegacyCoverageForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Legacy\LegacyImportVb6SourcesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Legacy\LegacyLauncherForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Legacy\LegacyPendientesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Legacy\LegacyPlaceholderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Legacy\LegacyScaffoldCenterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Legacy\NotImplementedFeatureForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.ActualizacionesNav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.Legacy.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.LegacyAutoMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.LegacyCommandPalette.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.LegacyScaffoldCenterMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.Licensing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.Navigation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.Permissions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.SecurityUi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.ToolsNav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainForm.VbsirHubs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Proveedores\AltaCompraForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Proveedores\AltaProveedorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Proveedores\ComprasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Proveedores\CuentaProveedorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Proveedores\ProveedoresForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="QA\QaRunnerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\ArticulosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosAlertasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosAlisamientoCoeficienteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosArticuloEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosArticuloPickerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosArticulosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosBajaGlobalArticulosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosCambioClavesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosCampanasMarketingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosCierresAnualForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosCierresMensualForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosClientesProveedoresForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosConfirmarPropuestaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosContableSyncForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosDocumentoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosDocumentosListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosEntradaEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosEntradasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosFaltasAlmacenForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosGradoServicioForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosGranRotacionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosImprimirPedidoCampanaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosImprimirPedidoNormalForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosInformesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosInventarioEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosInventarioReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosInventarioSeedDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosInventariosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosListadoPropuestaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosListaPreciosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosModificarPropuestaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosMovimientosExportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosMovimientosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosMovimientosPorReferenciaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosOtrosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosParametrosSuministroForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosPedidosAcuseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosPedidosPrintForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosPendientesFacturarForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosPendientesRecibirForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosPreciosConsolidadosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosPreciosMultiplesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosPropuestaPiezasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosReaprovisionamientoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosReaprovisionamientoForm.Wrapper.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosRecalculoParametrosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosRecepcionPedidosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosRepoPropuestaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosSalidaEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosSalidasATallerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosSalidasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosSeriesConfigForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosStockContractualForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosSuministroHostForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\RecambiosTablasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\TallerCitasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recambios\TallerSalaEsperaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recibos\ReciboManualForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recibos\RecibosCarteraAvanzadaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recibos\RecibosConceptosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recibos\RecibosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recibos\RecibosHistoricoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recibos\RecibosListadoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recibos\RecibosProcesosVbsirForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recibos\RecibosRemesasConciliacionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recibos\RecibosRemesasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recibos\RecibosRemesasWizardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Recibos\RecibosSociedadForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Reports\ReportDesignerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Reports\ReportRunnerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ReprogramarActuacionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Security\Licensing\LicenseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SetupMainDatabaseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\MissingDesignerHandlers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\OrdenEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\OrdenesListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\OrdenesReparacionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\PlaningTallerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerAnularOrdenForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerBaremoOperacionesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerBonoDiarioForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerCierreDiaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerConsultaVehiculoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerControlFichajeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerControlOperarioForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerExpressForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerFacturaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerFacturarOrdenesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerFacturasListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerFichajesEnCursoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerGarantiasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerGarantiasProcesosVbsirForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerHistoricoIntervencionesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerImputacionOrdenForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerInformeDiarioValoradoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerInformesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerManoObraAutoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerManoObraManualForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerOperariosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerOrdenesListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerOrdenForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerRelacionSegurosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerSeriesConfigForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerServicioGruaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerServicioGruaVbsirForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerSituacionVehiculoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerTextoPublicidadForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerValoracionOrdenForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taller\TallerVehiculosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tools\Cierre100Form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tools\CierreFinalForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tools\LookupGridForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tools\MultiEmpresaAuditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tools\SimpleTableBrowserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tools\VbsirParityLauncherForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tools\VbsirReportBrowserForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\EmbeddedTableForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Empresas\EmpresasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\GenericCrudForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\LookupForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Taller\OrdenesReparacionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Taller\VehiculosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tools\AccessDbExplorerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tools\CrudStudioForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tools\DbExplorerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Tools\TableLauncherForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Common\DataExplorerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Common\DynamicTableCrudForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Common\LookupTableForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\GenericRowDetailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\GenericRowEditForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\GenericTableModuleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Masters\OperariosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Masters\PiezasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Ordenes\OrdenLauncherForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\OrdenForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Taller\TallerHomeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Theming\ThemedForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\ComercialHubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\ContabilidadHubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\DiagramaOrganicoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\EstadisticaHubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\FacturacionHubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\IntegracionContableHubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\RecambiosHubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\RecibosHubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\ReportCenterHubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\TallerHubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\TallerHubForm.SegurosPatch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\VbsirHubBaseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\Vbsir\VbsirModuleInfoHubForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Updates\ActualizacionesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Usuarios\AltaUsuarioForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="BuscadorGlobalForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Usuarios\CambiarPasswordForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Clientes\ClientesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DocumentosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="EmpresaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Expedientes\ExpedientesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Expedientes\HistoricoExpedienteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Import\ImportWizardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PendientesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Plantillas\PlantillasForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Usuarios\PermisosRolForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Usuarios\RecoveryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Plantillas\SeleccionarPlantillaForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Usuarios\UsuariosForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

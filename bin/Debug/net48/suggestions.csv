@@ -1,0 +1,145 @@
+VB6_Form,VB6_Caption,Candidate_CSharpForm,CSharp_Text,Score(0-100)
+A001_T_GesVeh,TALLER -> VEHÃCULOS -> GESTIÃ“N DE VEHÃCULOS,Legyas.Taller.PlaningTallerForm,PlaningTallerForm,13
+A002_F_T_Consultas,TALLER -> VEHICULOS -> CONSULTA VEH. E.,Legyas.Taller.TallerVehiculosForm,TallerVehiculosForm,33
+A003_CSituVeh,TALLER -> VEHICULOS -> CONSULTA SITUACION VEHICULO,Legyas.Taller.TallerConsultaVehiculoForm,TallerConsultaVehiculoForm,38
+A004_HInterv,TALLER -> VEHICULOS -> CONSULTA HISTORICO INTERVENCIONES,Legyas.Taller.TallerHistoricoIntervencionesForm,TallerHistoricoIntervencionesForm,43
+A005_VDirectas,TALLER -> VEHICULOS -> VENTA DIR.,Legyas.Taller.TallerVehiculosForm,TallerVehiculosForm,33
+A006_Operarios,TALLER -> OPERARIOS -> GESTION OPERARIOS,Legyas.Taller.TallerOperariosForm,TallerOperariosForm,50
+A007_CManoObra,TALLER -> OPERARIOS -> CONTROL MANO OBRA AUTOMATICO,Legyas.Taller.TallerManoObraAutoForm,TallerManoObraAutoForm,33
+A008_CManoObra,TALLER -> OPERARIOS -> CONTROL MANO OBRA MANUAL,Legyas.Taller.TallerManoObraManualForm,TallerManoObraManualForm,50
+A009_BonoDia,TALLER -> OPERARIOS -> ACTUALIZACION BONO DIARIO,Legyas.Taller.TallerBonoDiarioForm,TallerBonoDiarioForm,43
+A010_F_FichOp,TALLER -> OPERARIOS -> CONTROL FICHAJE OPERARIO,Legyas.Taller.TallerControlFichajeForm,TallerControlFichajeForm,38
+A011_CtrlOper,TALLER -> OPERARIOS -> CONTROL OPERARIO,Legyas.Taller.TallerControlOperarioForm,TallerControlOperarioForm,43
+A012_13,S.Expres ( Horas Hacturadas ),,,0
+A014_Baremo,TALLER -> BAREMO DE OPERACIONES,Legyas.Taller.TallerBaremoOperacionesForm,TallerBaremoOperacionesForm,75
+A015_GOrdenes,TALLER / ORDENES DE REPARACIÃ“N / GESTIÃ“N DE ORDENES,LEGYAS.UI.OrdenForm,OrdenForm,15
+A016_IOrdenes,Taller / Ordenes de ReparaciÃ³n / Imputacion de Operaciones,Legyas.Taller.TallerBaremoOperacionesForm,TallerBaremoOperacionesForm,25
+A017_Valorar_Or,VALORACION ORDEN,Legyas.Taller.TallerValoracionOrdenForm,TallerValoracionOrdenForm,33
+A018_FSD_Or,"Facturar, Simulacion & Duplicacion",,,0
+A019_AnularF,ANULAR ORDEN,Legyas.Taller.TallerAnularOrdenForm,TallerAnularOrdenForm,50
+A020_Confi_Presup,CONFIRMAR PRESUPUESTO,,,0
+A021_ValCosto,VALORAR ORDEN AL COSTO,LEGYAS.UI.OrdenForm,OrdenForm,20
+A023_BuscaFac,Buscar Documento - Factura,LEGYAS.AltaDocumentoForm,AltaDocumentoForm,14
+A030_Conta_Cierre,Cierre Contabilidad,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,20
+A031_Inf_Conta,Informes Contabilidad,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,17
+A040_FCompo_Manual,"Texto Factura Taller, Composicion Manual",Legyas.Taller.TallerManoObraManualForm,TallerManoObraManualForm,22
+A041_AnularF2,ANULAR FACTURA,LEGYAS.Forms.RectificarFacturaForm,RectificarFacturaForm,20
+A042_TabGC,Tablas GestiCom,Legyas.Recambios.RecambiosTablasForm,RecambiosTablasForm,17
+A050_F_FichAu,TALLER -> OPERARIOS -> FICHAJES EN CURSO,Legyas.Taller.TallerFichajesEnCursoForm,TallerFichajesEnCursoForm,43
+FCO_Inte,Otros / Contabilidad / IntegraciÃ³n Contable,Legyas.Taller.TallerHistoricoIntervencionesForm,TallerHistoricoIntervencionesForm,15
+FCO_INTE2,Otros / Contabilidad / IntegraciÃ³n Contable,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,14
+FCO_Tras,Otros / Contabilidad,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,20
+FC_Apun,Contabilidad / Apuntes / GestiÃ³n de Apuntes,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,20
+FC_BalFor,Ver Informe,,,0
+FC_CopCB,OTROS / CONTABILIDAD,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,20
+FC_Cuentas,Contabilidad / Ficheros / Cuentas / GestiÃ³n de Cuentas,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,20
+FC_Empre,Contabilidad / Ficheros / Empresas,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,20
+FC_FicVar,Porcentajes PrevisiÃ³n por Antiguedad,,,0
+FC_Infor,Contabilidad,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,33
+FC_Iva01,Contabilidad / I.V.A. / GestiÃ³n de Ficheros,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,20
+FC_Iva02,&Nif Cliente,LEGYAS.AltaClienteForm,AltaClienteForm,25
+FC_Iva03,&Generar Fichero,,,0
+FC_ParPen,Contabilidad / Ctas. Terceros / GestiÃ³n Partidas Pendientes,LEGYAS.PendientesForm,PendientesForm,13
+FC_TerInf,Ver Informe,,,0
+FC_TransCo,Otros / Contabilidad,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,20
+FI_Albaran,Recambios / Informes,Legyas.Recambios.RecambiosInformesForm,RecambiosInformesForm,67
+FI_Anamenfa,Recambios / Informes / Ventas Mensuales Clientes,Legyas.Recambios.RecambiosInformesForm,RecambiosInformesForm,33
+FI_GenerInf,Recambios / Informes / Generador de Informes,Legyas.Recambios.RecambiosInformesForm,RecambiosInformesForm,40
+FI_Grado,Recambios / Alertas,Legyas.Recambios.RecambiosAlertasForm,RecambiosAlertasForm,67
+FI_Improved,Recambios / Informes / Clientes-Proveedores,Legyas.Recambios.RecambiosClientesProveedoresForm,RecambiosClientesProveedoresForm,60
+FI_INFOR,Recambios / Informes,Legyas.Recambios.RecambiosInformesForm,RecambiosInformesForm,67
+FI_Listacod,Recambios / Informes,Legyas.Recambios.RecambiosInformesForm,RecambiosInformesForm,67
+FI_Moveref,Recambios / Informes,Legyas.Recambios.RecambiosInformesForm,RecambiosInformesForm,67
+FI_SAP,Recambios / Informes,Legyas.Recambios.RecambiosInformesForm,RecambiosInformesForm,67
+FI_TINF,Taller / Informes,Legyas.Taller.TallerInformesForm,TallerInformesForm,67
+FrmSpla,FrmSpla.frx,,,0
+FT_GAbono,Taller / Proceso de GarantÃ­as,Legyas.Taller.PlaningTallerForm,PlaningTallerForm,17
+FT_Garan,Taller / Proceso GarantÃ­as,Legyas.Taller.PlaningTallerForm,PlaningTallerForm,17
+FT_SolGar,Taller / Proceso de GarantÃ­as,Legyas.Taller.PlaningTallerForm,PlaningTallerForm,14
+F_AcusePed,Recambios / Ficheros / Pedidos / Acuse Pedidos,Legyas.Recambios.RecambiosPedidosAcuseForm,RecambiosPedidosAcuseForm,60
+F_AcusePed2,Recambios / Ficheros / Pedidos / Acuse Pedidos EP0093,Legyas.Recambios.RecambiosPedidosAcuseForm,RecambiosPedidosAcuseForm,50
+F_Articu,Recambios / Ficheros / ArtÃ­culos,Legyas.Recambios.RecambiosArticulosForm,RecambiosArticulosForm,32
+F_Aviso,Â¡ Â¡ Â¡  AVISO  ! ! !,,,0
+F_B01ban,Recibos \ Bancos,,,0
+F_B02rec,Recibos \ GestiÃ³n Recibos,,,0
+F_B03gen,Recibos \ Recibos \ Generar OperaciÃ³n Concepto,,,0
+F_B04iba,Visualizar Informe,,,0
+F_B05emi,Recibos \ Recibos \ EmisiÃ³n de Recibos,,,0
+F_B06dis,Recibos \ Recibos \  EmisiÃ³n Fichero a Disco,,,0
+F_B07his,Recibos \ HistÃ³rico \ HistÃ³rico Consulta,Legyas.Taller.TallerConsultaVehiculoForm,TallerConsultaVehiculoForm,14
+F_B08bcl,Aceptar,,,0
+F_B09con,Recibos \ Conceptos,,,0
+F_B10soc,Recibos \ Sociedad,,,0
+F_BajaG,Recambios / Ficheros / Baja Global de ArtÃ­culos,Legyas.Recambios.RecambiosBajaGlobalArticulosForm,RecambiosBajaGlobalArticulosForm,58
+F_CamMar,Otros / Recambios / CampaÃ±as-Fam.Marketing,Legyas.Recambios.RecambiosOtrosForm,RecambiosOtrosForm,25
+F_CanalGes,Otros / Canal Auto / GestiÃ³n Propuestas,LEGYAS.AutoAsientosForm,AutoAsientosForm,14
+F_CanalPro,Otros / Stock Azeler / Propuesta Piezas,Legyas.Recambios.RecambiosPropuestaPiezasForm,RecambiosPropuestaPiezasForm,25
+F_CierA,Recambios / Cierres / Anual,Legyas.Recambios.RecambiosCierresAnualForm,RecambiosCierresAnualForm,75
+F_CierM,Recambios / Cierres / Mensual,Legyas.Recambios.RecambiosCierresMensualForm,RecambiosCierresMensualForm,75
+F_Citas,Planificador de Citas VBSIR,,,0
+F_ConArt,Fichero ArtÃ­culos,,,0
+F_Consul,Fichero de Proveedores-Clientes,Legyas.Recambios.RecambiosClientesProveedoresForm,RecambiosClientesProveedoresForm,40
+F_Contrato,VbSir  -  C o n t r a t o   U s u a r i o,,,0
+F_CorSto,Recambios / Movimientos / CorrecciÃ³n de Stock,Legyas.Recambios.RecambiosMovimientosForm,RecambiosMovimientosForm,33
+F_DatMan,Contabilidad / Informes / Estado de Operaciones / Datos Manuales,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,11
+F_DbGrid,Ayuda,LEGYAS.Tools.DbExplorerForm,DbExplorerForm,25
+F_DbGrid2,Ayuda,LEGYAS.Tools.DbExplorerForm,DbExplorerForm,25
+F_Descarga,Programa Descarga VBSIR,,,0
+F_DifIvApu,Diferencia con I.V.A.,,,0
+F_DtoCPC,Impuestos ......................,,,0
+F_Dupabo,Recambios / Movimientos / Duplicar AnulaciÃ³n,Legyas.Recambios.RecambiosMovimientosForm,RecambiosMovimientosForm,40
+F_E01Est,AlmacÃ©n,,,0
+F_E02Ita,General,,,0
+F_E03Ipi,&AÃ±adir,,,0
+F_E04cpi,EstadÃ­stica \ Consulta Piezas,LEGYAS.UI.Masters.PiezasForm,PiezasForm,20
+F_E05uti,Aceptar,,,0
+F_EntAlm,Recambios / Movimientos / Entradas de AlmacÃ©n,Legyas.Recambios.RecambiosMovimientosForm,RecambiosMovimientosForm,33
+F_EntCen,Recambios / Movimientos / Entradas Intercentro,Legyas.Recambios.RecambiosMovimientosForm,RecambiosMovimientosForm,33
+F_Envio_Speeder,ENVIO SPEEDER,,,0
+F_Espera,Cita Previa - Sala de Espera,,,0
+F_ExpConta,ExportaciÃ³n Vbsir a Contaplus,,,0
+F_F01Rec,Recibos Facturas de Recambios,Legyas.Recambios.RecambiosAlertasForm,RecambiosAlertasForm,20
+F_F02Tal,F2,,,0
+F_F03Agr,F2,,,0
+F_F04lin,&Modificar,,,0
+F_F05Res,ACEPTAR,,,0
+F_F06Man,Facturas / Factura Manual,LEGYAS.AsientoManualForm,AsientoManualForm,20
+F_I01Lis,Listado de Inventario,LEGYAS.IvaListadoForm,IvaListadoForm,25
+F_I02Tom,Toma de Inventario,,,0
+F_I03Rot,Inventarios Rotativos,,,0
+F_I04Val,ValoraciÃ³n de Inventario,,,0
+F_Info,Form1,Legyas.Recambios.RecambiosInformesForm,RecambiosInformesForm,15
+F_login,Form1,LEGYAS.LoginForm,LoginForm,80
+F_Lopd,Form1,,,0
+F_Mail,&Aceptar,,,0
+F_Menus,Form1,,,0
+F_ModPro,Recambios / Suministro / ModificaciÃ³n de Propuesta,Legyas.Recambios.RecambiosPropuestaPiezasForm,RecambiosPropuestaPiezasForm,29
+F_OtVar,Otros / Recambios,Legyas.Recambios.RecambiosOtrosForm,RecambiosOtrosForm,50
+F_Pasw,Otros / Recambios / Cambio de Claves,Legyas.Recambios.RecambiosCambioClavesForm,RecambiosCambioClavesForm,60
+F_Pedido,Recamios / Ficheros / Pedidos,Legyas.Recambios.RecambiosPedidosAcuseForm,RecambiosPedidosAcuseForm,32
+F_PedidoRec,Recambios / Movimientos / Pedidos Recepcionados,Legyas.Recambios.RecambiosMovimientosForm,RecambiosMovimientosForm,33
+F_PostV,Otros / Post-Venta,Legyas.Recambios.RecambiosOtrosForm,RecambiosOtrosForm,25
+F_Precio,Recambios / Ficheros / Lista de Precios,Legyas.Recambios.RecambiosListaPreciosForm,RecambiosListaPreciosForm,75
+F_PreMul,Recambios / Ficheros / Precios Consolidados,Legyas.Recambios.RecambiosPreciosConsolidadosForm,RecambiosPreciosConsolidadosForm,50
+F_PreRec,Recambios / Movimientos / Presupuesto Recambios,Legyas.Recambios.RecambiosMovimientosForm,RecambiosMovimientosForm,40
+F_ProCli,Recambios / Ficheros / Clientes-Proveedores,Legyas.Recambios.RecambiosClientesProveedoresForm,RecambiosClientesProveedoresForm,50
+F_Pronom,Fichero RazÃ³n Social,,,0
+F_RAnula,Recambios / Movimientos / Anulaciones,Legyas.Recambios.RecambiosMovimientosForm,RecambiosMovimientosForm,50
+F_RecePe,Recambios / Movimientos / RecepciÃ³n de Pedidos,Legyas.Recambios.RecambiosMovimientosForm,RecambiosMovimientosForm,33
+F_Salcen,Recambios / Movimientos / Salidas Intercentro,Legyas.Recambios.RecambiosMovimientosForm,RecambiosMovimientosForm,40
+F_Salint,Recambios / Movimientos / Salidas Internas,Legyas.Recambios.RecambiosMovimientosForm,RecambiosMovimientosForm,40
+F_SalTal,Recambios / Movimientos / Salidas a Taller,Legyas.Recambios.RecambiosMovimientosForm,RecambiosMovimientosForm,33
+F_SerGrua,Taller / Servicio de GrÃºa,Legyas.Taller.TallerServicioGruaForm,TallerServicioGruaForm,60
+F_SMS,Otros / GestiÃ³n SMS,Legyas.Recambios.RecambiosOtrosForm,RecambiosOtrosForm,25
+F_Suminm,Recambios / Suministro,Legyas.Recambios.RecambiosAlertasForm,RecambiosAlertasForm,25
+F_TabExcel,Contabilidad / Informes / Estado de Operaciones,LEGYAS.UI.Vbsir.ContabilidadHubForm,ContabilidadHubForm,14
+F_Tablas,Recambios / Ficheros / Tablas,Legyas.Recambios.RecambiosTablasForm,RecambiosTablasForm,82
+F_TabVol,Recambios / Ficheros / Tablas,Legyas.Recambios.RecambiosTablasForm,RecambiosTablasForm,40
+F_TallExp,Taller / Fichero Express,Legyas.Taller.TallerExpressForm,TallerExpressForm,40
+F_TallExp2,Clave,,,0
+F_TallPla,Planing de Taller,Legyas.Taller.PlaningTallerForm,PlaningTallerForm,50
+F_TallSeg,RelaciÃ³n de Seguros,,,0
+F_Trans,S  I  R  B  A  S  E  S,,,0
+F_usuario,AutenticaciÃ³n de usuarios,LEGYAS.UsuariosForm,UsuariosForm,63
+F_Vtasm,Recambios / Movimientos / Ventas de Mostrador,Legyas.Recambios.RecambiosMovimientosForm,RecambiosMovimientosForm,40
+MDIForm1,,,,0

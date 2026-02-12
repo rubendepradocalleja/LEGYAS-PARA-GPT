@@ -1,0 +1,192 @@
+﻿[
+  {
+    "folder": "Taller",
+    "name": "TallerVehiculosForm",
+    "title": "Taller - Vehículos"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerConsultaVehiculoForm",
+    "title": "Taller - Consulta vehículo"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerSituacionVehiculoForm",
+    "title": "Taller - Situación vehículo"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerHistoricoIntervencionesForm",
+    "title": "Taller - Histórico intervenciones"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerOperariosForm",
+    "title": "Taller - Operarios"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerFichajesEnCursoForm",
+    "title": "Taller - Fichajes en curso"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerControlFichajeForm",
+    "title": "Taller - Control fichaje operario"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerControlOperarioForm",
+    "title": "Taller - Control operario"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerManoObraAutoForm",
+    "title": "Taller - Control mano de obra (auto)"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerManoObraManualForm",
+    "title": "Taller - Control mano de obra (manual)"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerBaremoOperacionesForm",
+    "title": "Taller - Baremo de operaciones"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerBonoDiarioForm",
+    "title": "Taller - Actualización bono diario"
+  },
+  {
+    "folder": "Taller",
+    "name": "OrdenesReparacionForm",
+    "title": "Taller - Órdenes de reparación"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerImputacionOrdenForm",
+    "title": "Taller - Imputación de orden"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerValoracionOrdenForm",
+    "title": "Taller - Valoración de orden"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerAnularOrdenForm",
+    "title": "Taller - Anular orden"
+  },
+  {
+    "folder": "Taller",
+    "name": "PlaningTallerForm",
+    "title": "Taller - Planing"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerExpressForm",
+    "title": "Taller - Express"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerGarantiasForm",
+    "title": "Taller - Garantías"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerServicioGruaForm",
+    "title": "Taller - Servicio de grúa"
+  },
+  {
+    "folder": "Taller",
+    "name": "TallerInformesForm",
+    "title": "Taller - Informes"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosArticulosForm",
+    "title": "Recambios - Artículos"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosBajaGlobalArticulosForm",
+    "title": "Recambios - Baja global de artículos"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosListaPreciosForm",
+    "title": "Recambios - Lista de precios"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosPreciosConsolidadosForm",
+    "title": "Recambios - Precios consolidados"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosTablasForm",
+    "title": "Recambios - Tablas"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosPedidosAcuseForm",
+    "title": "Recambios - Pedidos (acuse)"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosMovimientosForm",
+    "title": "Recambios - Movimientos"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosSalidasATallerForm",
+    "title": "Recambios - Salidas a taller"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosAlertasForm",
+    "title": "Recambios - Alertas"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosCierresMensualForm",
+    "title": "Recambios - Cierres mensual"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosCierresAnualForm",
+    "title": "Recambios - Cierres anual"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosClientesProveedoresForm",
+    "title": "Recambios - Clientes/Proveedores"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosCampanasMarketingForm",
+    "title": "Recambios - Campañas / Fam. Marketing"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosPropuestaPiezasForm",
+    "title": "Recambios - Propuesta piezas (Stock)"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosOtrosForm",
+    "title": "Recambios - Otros"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosCambioClavesForm",
+    "title": "Recambios - Cambio de claves"
+  },
+  {
+    "folder": "Recambios",
+    "name": "RecambiosInformesForm",
+    "title": "Recambios - Informes"
+  }
+]

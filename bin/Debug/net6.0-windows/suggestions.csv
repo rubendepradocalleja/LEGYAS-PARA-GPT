@@ -1,0 +1,508 @@
+VB6_Form,VB6_Caption,Candidate_CSharpForm,CSharp_Text,Score(0-100)
+A042_TabGC,Tablas GestiCom,RecambiosTablasForm,,14
+A042_TabGC,Tablas GestiCom,ClientesForm,Gestión de clientes,11
+A042_TabGC,Tablas GestiCom,ExpedientesForm,Gestión de expedientes,11
+A042_TabGC,Tablas GestiCom,UsuariosForm,Gestión de usuarios,11
+Citas,Planificador de Citas VBSIR,AgendaForm,Agenda de actuaciones,17
+Citas,Planificador de Citas VBSIR,AltaEmpresaForm,Alta de empresa,17
+Citas,Planificador de Citas VBSIR,DiarioForm,Diario de actividad,17
+Citas,Planificador de Citas VBSIR,PlanCuentasForm,Plan de cuentas,17
+Citas,Planificador de Citas VBSIR,BackupForm,Copias de seguridad,14
+Descarga,Programa Descarga VBSIR,ImportWizardForm,Importar datos desde VBSIR,12
+FCO_Inte,Otros / Contabilidad / Integraci�n Contable,DiarioContableForm,Diario contable,12
+FCO_Inte,Otros / Contabilidad / Integraci�n Contable,RecambiosOtrosForm,,12
+FCO_Inte,Otros / Contabilidad / Integraci�n Contable,FacturasForm,Facturación,11
+FCO_Inte,Otros / Contabilidad / Integraci�n Contable,RecoveryForm,Recuperación,11
+FCO_Inte,Otros / Contabilidad / Integraci�n Contable,ClientesForm,Gestión de clientes,10
+FCO_Inte2,Otros / Contabilidad / Integraci�n Contable,DiarioContableForm,Diario contable,12
+FCO_Inte2,Otros / Contabilidad / Integraci�n Contable,RecambiosOtrosForm,,12
+FCO_Inte2,Otros / Contabilidad / Integraci�n Contable,FacturasForm,Facturación,11
+FCO_Inte2,Otros / Contabilidad / Integraci�n Contable,RecoveryForm,Recuperación,11
+FCO_Inte2,Otros / Contabilidad / Integraci�n Contable,ClientesForm,Gestión de clientes,10
+FCO_Tras,Otros / Contabilidad,RecambiosOtrosForm,,20
+FC_Apun,Contabilidad / Apuntes / Gesti�n de Apuntes,ClientesForm,Gestión de clientes,38
+FC_Apun,Contabilidad / Apuntes / Gesti�n de Apuntes,ExpedientesForm,Gestión de expedientes,38
+FC_Apun,Contabilidad / Apuntes / Gesti�n de Apuntes,UsuariosForm,Gestión de usuarios,38
+FC_Apun,Contabilidad / Apuntes / Gesti�n de Apuntes,OrdenForm,Orden de Reparación,22
+FC_Apun,Contabilidad / Apuntes / Gesti�n de Apuntes,AgendaForm,Agenda de actuaciones,11
+FC_CopCB,OTROS / CONTABILIDAD,RecambiosOtrosForm,,17
+FC_Cuentas,Contabilidad / Ficheros / Cuentas / Gesti�n de Cuentas,ClientesForm,Gestión de clientes,38
+FC_Cuentas,Contabilidad / Ficheros / Cuentas / Gesti�n de Cuentas,ExpedientesForm,Gestión de expedientes,38
+FC_Cuentas,Contabilidad / Ficheros / Cuentas / Gesti�n de Cuentas,UsuariosForm,Gestión de usuarios,38
+FC_Cuentas,Contabilidad / Ficheros / Cuentas / Gesti�n de Cuentas,PlanCuentasForm,Plan de cuentas,25
+FC_Cuentas,Contabilidad / Ficheros / Cuentas / Gesti�n de Cuentas,OrdenForm,Orden de Reparación,22
+FC_Empre,Contabilidad / Ficheros / Empresas,EmpresaForm,Empresas,17
+FC_FicVar,Porcentajes Previsi�n por Antiguedad,ConfiguracionFiscalForm,Configuración fiscal por empresa,17
+FC_FicVar,Porcentajes Previsi�n por Antiguedad,FacturasForm,Facturación,10
+FC_FicVar,Porcentajes Previsi�n por Antiguedad,RecoveryForm,Recuperación,10
+FC_FicVar,Porcentajes Previsi�n por Antiguedad,ClientesForm,Gestión de clientes,9
+FC_FicVar,Porcentajes Previsi�n por Antiguedad,ExpedientesForm,Gestión de expedientes,9
+FC_Iva01,Contabilidad / I.V.A. / Gesti�n de Ficheros,ClientesForm,Gestión de clientes,27
+FC_Iva01,Contabilidad / I.V.A. / Gesti�n de Ficheros,ExpedientesForm,Gestión de expedientes,27
+FC_Iva01,Contabilidad / I.V.A. / Gesti�n de Ficheros,UsuariosForm,Gestión de usuarios,27
+FC_Iva01,Contabilidad / I.V.A. / Gesti�n de Ficheros,OrdenForm,Orden de Reparación,17
+FC_Iva01,Contabilidad / I.V.A. / Gesti�n de Ficheros,AgendaForm,Agenda de actuaciones,8
+FC_Iva02,&Nif Cliente,AltaClienteForm,Cliente,20
+FC_Iva02,&Nif Cliente,CuentaClienteForm,Cuenta cliente,20
+FC_ParPen,Contabilidad / Ctas. Terceros / Gesti�n Partidas Pendientes,ClientesForm,Gestión de clientes,17
+FC_ParPen,Contabilidad / Ctas. Terceros / Gesti�n Partidas Pendientes,ExpedientesForm,Gestión de expedientes,17
+FC_ParPen,Contabilidad / Ctas. Terceros / Gesti�n Partidas Pendientes,UsuariosForm,Gestión de usuarios,17
+FC_ParPen,Contabilidad / Ctas. Terceros / Gesti�n Partidas Pendientes,PendientesForm,Pendientes / Vencidos,9
+FC_ParPen,Contabilidad / Ctas. Terceros / Gesti�n Partidas Pendientes,FacturasForm,Facturación,8
+FC_TransCo,Otros / Contabilidad,RecambiosOtrosForm,,17
+FI_Albar,Recambios / Informes,RecambiosInformesForm,,65
+FI_Albar,Recambios / Informes,RecambiosAlertasForm,,20
+FI_Albar,Recambios / Informes,RecambiosArticulosForm,,20
+FI_Albar,Recambios / Informes,RecambiosMovimientosForm,,20
+FI_Albar,Recambios / Informes,RecambiosOtrosForm,,20
+FI_Amnfa,Recambios / Informes / Ventas Mensuales Clientes,RecambiosInformesForm,,44
+FI_Amnfa,Recambios / Informes / Ventas Mensuales Clientes,RecambiosClientesProveedoresForm,,25
+FI_Amnfa,Recambios / Informes / Ventas Mensuales Clientes,RecambiosAlertasForm,,12
+FI_Amnfa,Recambios / Informes / Ventas Mensuales Clientes,RecambiosArticulosForm,,12
+FI_Amnfa,Recambios / Informes / Ventas Mensuales Clientes,RecambiosMovimientosForm,,12
+FI_GenerInf,Recambios / Informes / Generador de Informes,RecambiosInformesForm,,44
+FI_GenerInf,Recambios / Informes / Generador de Informes,RecambiosAlertasForm,,12
+FI_GenerInf,Recambios / Informes / Generador de Informes,RecambiosArticulosForm,,12
+FI_GenerInf,Recambios / Informes / Generador de Informes,RecambiosMovimientosForm,,12
+FI_GenerInf,Recambios / Informes / Generador de Informes,RecambiosOtrosForm,,12
+FI_Grado,Recambios / Alertas,RecambiosAlertasForm,,65
+FI_Grado,Recambios / Alertas,RecambiosArticulosForm,,20
+FI_Grado,Recambios / Alertas,RecambiosInformesForm,,20
+FI_Grado,Recambios / Alertas,RecambiosMovimientosForm,,20
+FI_Grado,Recambios / Alertas,RecambiosOtrosForm,,20
+FI_Improved,Recambios / Informes / Clientes-Proveedores,RecambiosClientesProveedoresForm,,50
+FI_Improved,Recambios / Informes / Clientes-Proveedores,RecambiosInformesForm,,48
+FI_Improved,Recambios / Informes / Clientes-Proveedores,ProveedoresForm,Proveedores,17
+FI_Improved,Recambios / Informes / Clientes-Proveedores,RecambiosAlertasForm,,14
+FI_Improved,Recambios / Informes / Clientes-Proveedores,RecambiosArticulosForm,,14
+FI_INFOR,Recambios / Informes,RecambiosInformesForm,,65
+FI_INFOR,Recambios / Informes,RecambiosAlertasForm,,20
+FI_INFOR,Recambios / Informes,RecambiosArticulosForm,,20
+FI_INFOR,Recambios / Informes,RecambiosMovimientosForm,,20
+FI_INFOR,Recambios / Informes,RecambiosOtrosForm,,20
+FI_Licod,Recambios / Informes,RecambiosInformesForm,,65
+FI_Licod,Recambios / Informes,RecambiosAlertasForm,,20
+FI_Licod,Recambios / Informes,RecambiosArticulosForm,,20
+FI_Licod,Recambios / Informes,RecambiosMovimientosForm,,20
+FI_Licod,Recambios / Informes,RecambiosOtrosForm,,20
+FI_Mvref,Recambios / Informes,RecambiosInformesForm,,65
+FI_Mvref,Recambios / Informes,RecambiosAlertasForm,,20
+FI_Mvref,Recambios / Informes,RecambiosArticulosForm,,20
+FI_Mvref,Recambios / Informes,RecambiosMovimientosForm,,20
+FI_Mvref,Recambios / Informes,RecambiosOtrosForm,,20
+FI_SAP,Recambios / Informes,RecambiosInformesForm,,65
+FI_SAP,Recambios / Informes,RecambiosAlertasForm,,20
+FI_SAP,Recambios / Informes,RecambiosArticulosForm,,20
+FI_SAP,Recambios / Informes,RecambiosMovimientosForm,,20
+FI_SAP,Recambios / Informes,RecambiosOtrosForm,,20
+FI_TINF,Taller / Informes,TallerInformesForm,,65
+FI_TINF,Taller / Informes,PlaningTallerForm,,20
+FI_TINF,Taller / Informes,RecambiosInformesForm,,20
+FI_TINF,Taller / Informes,TallerExpressForm,,20
+FI_TINF,Taller / Informes,TallerGarantiasForm,,20
+FT_GAbono,Taller / Proceso de Garant�as,PlaningTallerForm,,12
+FT_GAbono,Taller / Proceso de Garant�as,TallerExpressForm,,12
+FT_GAbono,Taller / Proceso de Garant�as,TallerGarantiasForm,,12
+FT_GAbono,Taller / Proceso de Garant�as,TallerHomeForm,Taller,12
+FT_GAbono,Taller / Proceso de Garant�as,TallerInformesForm,,12
+FT_Garan,Taller / Proceso Garant�as,PlaningTallerForm,,14
+FT_Garan,Taller / Proceso Garant�as,TallerExpressForm,,14
+FT_Garan,Taller / Proceso Garant�as,TallerGarantiasForm,,14
+FT_Garan,Taller / Proceso Garant�as,TallerHomeForm,Taller,14
+FT_Garan,Taller / Proceso Garant�as,TallerInformesForm,,14
+FT_SolGar,Taller / Proceso de Garant�as,PlaningTallerForm,,11
+FT_SolGar,Taller / Proceso de Garant�as,TallerExpressForm,,11
+FT_SolGar,Taller / Proceso de Garant�as,TallerGarantiasForm,,11
+FT_SolGar,Taller / Proceso de Garant�as,TallerHomeForm,Taller,11
+FT_SolGar,Taller / Proceso de Garant�as,TallerInformesForm,,11
+F_AcusePed,Recambios / Ficheros / Pedidos / Acuse Pedidos,RecambiosPedidosAcuseForm,,60
+F_AcusePed,Recambios / Ficheros / Pedidos / Acuse Pedidos,RecambiosAlertasForm,,17
+F_AcusePed,Recambios / Ficheros / Pedidos / Acuse Pedidos,RecambiosArticulosForm,,17
+F_AcusePed,Recambios / Ficheros / Pedidos / Acuse Pedidos,RecambiosInformesForm,,17
+F_AcusePed,Recambios / Ficheros / Pedidos / Acuse Pedidos,RecambiosMovimientosForm,,17
+F_AcusePed2,Recambios / Ficheros / Pedidos / Acuse Pedidos EP0093,RecambiosPedidosAcuseForm,,50
+F_AcusePed2,Recambios / Ficheros / Pedidos / Acuse Pedidos EP0093,RecambiosAlertasForm,,14
+F_AcusePed2,Recambios / Ficheros / Pedidos / Acuse Pedidos EP0093,RecambiosArticulosForm,,14
+F_AcusePed2,Recambios / Ficheros / Pedidos / Acuse Pedidos EP0093,RecambiosInformesForm,,14
+F_AcusePed2,Recambios / Ficheros / Pedidos / Acuse Pedidos EP0093,RecambiosMovimientosForm,,14
+F_Articu,Recambios / Ficheros / Art�culos,RecambiosAlertasForm,,17
+F_Articu,Recambios / Ficheros / Art�culos,RecambiosArticulosForm,,17
+F_Articu,Recambios / Ficheros / Art�culos,RecambiosInformesForm,,17
+F_Articu,Recambios / Ficheros / Art�culos,RecambiosMovimientosForm,,17
+F_Articu,Recambios / Ficheros / Art�culos,RecambiosOtrosForm,,17
+F_B02rec,Recibos \ Gesti�n Recibos,ClientesForm,Gestión de clientes,33
+F_B02rec,Recibos \ Gesti�n Recibos,ExpedientesForm,Gestión de expedientes,33
+F_B02rec,Recibos \ Gesti�n Recibos,UsuariosForm,Gestión de usuarios,33
+F_B02rec,Recibos \ Gesti�n Recibos,FacturasForm,Facturación,17
+F_B02rec,Recibos \ Gesti�n Recibos,RecoveryForm,Recuperación,17
+F_B03gen,Recibos \ Recibos \ Generar Operaci�n Concepto,FacturasForm,Facturación,12
+F_B03gen,Recibos \ Recibos \ Generar Operaci�n Concepto,RecoveryForm,Recuperación,12
+F_B03gen,Recibos \ Recibos \ Generar Operaci�n Concepto,ClientesForm,Gestión de clientes,11
+F_B03gen,Recibos \ Recibos \ Generar Operaci�n Concepto,ExpedientesForm,Gestión de expedientes,11
+F_B03gen,Recibos \ Recibos \ Generar Operaci�n Concepto,OrdenForm,Orden de Reparación,11
+F_B05emi,Recibos \ Recibos \ Emisi�n de Recibos,ClientesForm,Gestión de clientes,29
+F_B05emi,Recibos \ Recibos \ Emisi�n de Recibos,ExpedientesForm,Gestión de expedientes,29
+F_B05emi,Recibos \ Recibos \ Emisi�n de Recibos,OrdenForm,Orden de Reparación,29
+F_B05emi,Recibos \ Recibos \ Emisi�n de Recibos,UsuariosForm,Gestión de usuarios,29
+F_B05emi,Recibos \ Recibos \ Emisi�n de Recibos,AgendaForm,Agenda de actuaciones,14
+F_B06dis,Recibos \ Recibos \  Emisi�n Fichero a Disco,AuditoriaForm,Auditoría,11
+F_B06dis,Recibos \ Recibos \  Emisi�n Fichero a Disco,FacturasForm,Facturación,11
+F_B06dis,Recibos \ Recibos \  Emisi�n Fichero a Disco,RecoveryForm,Recuperación,11
+F_B06dis,Recibos \ Recibos \  Emisi�n Fichero a Disco,AltaDocumentoForm,Añadir documento,10
+F_B06dis,Recibos \ Recibos \  Emisi�n Fichero a Disco,CambiarPasswordForm,Cambiar contraseña,10
+F_B07his,Recibos \ Hist�rico \ Hist�rico Consulta,HistoricoExpedienteForm,Histórico del expediente,25
+F_B07his,Recibos \ Hist�rico \ Hist�rico Consulta,TallerConsultaVehiculoForm,,14
+F_BajaG,Recambios / Ficheros / Baja Global de Art�culos,RecambiosBajaGlobalArticulosForm,,33
+F_BajaG,Recambios / Ficheros / Baja Global de Art�culos,RecambiosAlertasForm,,11
+F_BajaG,Recambios / Ficheros / Baja Global de Art�culos,RecambiosArticulosForm,,11
+F_BajaG,Recambios / Ficheros / Baja Global de Art�culos,RecambiosInformesForm,,11
+F_BajaG,Recambios / Ficheros / Baja Global de Art�culos,RecambiosMovimientosForm,,11
+F_CamMar,Otros / Recambios / Campa�as-Fam.Marketing,RecambiosOtrosForm,,25
+F_CamMar,Otros / Recambios / Campa�as-Fam.Marketing,RecambiosCampanasMarketingForm,,22
+F_CamMar,Otros / Recambios / Campa�as-Fam.Marketing,RecambiosAlertasForm,,11
+F_CamMar,Otros / Recambios / Campa�as-Fam.Marketing,RecambiosArticulosForm,,11
+F_CamMar,Otros / Recambios / Campa�as-Fam.Marketing,RecambiosInformesForm,,11
+F_CanalGes,Otros / Canal Auto / Gesti�n Propuestas,ClientesForm,Gestión de clientes,22
+F_CanalGes,Otros / Canal Auto / Gesti�n Propuestas,ExpedientesForm,Gestión de expedientes,22
+F_CanalGes,Otros / Canal Auto / Gesti�n Propuestas,UsuariosForm,Gestión de usuarios,22
+F_CanalGes,Otros / Canal Auto / Gesti�n Propuestas,RecambiosOtrosForm,,12
+F_CanalGes,Otros / Canal Auto / Gesti�n Propuestas,AutoAsientosForm,Huella,11
+F_CanalPro,Otros / Stock Azeler / Propuesta Piezas,RecambiosPropuestaPiezasForm,,25
+F_CanalPro,Otros / Stock Azeler / Propuesta Piezas,RecambiosOtrosForm,,12
+F_CierA,Recambios / Cierres / Anual,RecambiosCierresAnualForm,,75
+F_CierA,Recambios / Cierres / Anual,RecambiosCierresMensualForm,,33
+F_CierA,Recambios / Cierres / Anual,RecambiosAlertasForm,,17
+F_CierA,Recambios / Cierres / Anual,RecambiosArticulosForm,,17
+F_CierA,Recambios / Cierres / Anual,RecambiosInformesForm,,17
+F_CierM,Recambios / Cierres / Mensual,RecambiosCierresMensualForm,,75
+F_CierM,Recambios / Cierres / Mensual,RecambiosCierresAnualForm,,33
+F_CierM,Recambios / Cierres / Mensual,RecambiosAlertasForm,,17
+F_CierM,Recambios / Cierres / Mensual,RecambiosArticulosForm,,17
+F_CierM,Recambios / Cierres / Mensual,RecambiosInformesForm,,17
+F_Consul,Fichero de Proveedores-Clientes,RecambiosClientesProveedoresForm,,33
+F_Consul,Fichero de Proveedores-Clientes,ClientesForm,Gestión de clientes,29
+F_Consul,Fichero de Proveedores-Clientes,ProveedoresForm,Proveedores,20
+F_Consul,Fichero de Proveedores-Clientes,AgendaForm,Agenda de actuaciones,14
+F_Consul,Fichero de Proveedores-Clientes,AltaEmpresaForm,Alta de empresa,14
+F_Contrato,VbSir  -  C o n t r a t o   U s u a r i o,AltaDocumentoForm,Añadir documento,7
+F_Contrato,VbSir  -  C o n t r a t o   U s u a r i o,AuditoriaForm,Auditoría,7
+F_Contrato,VbSir  -  C o n t r a t o   U s u a r i o,CambiarPasswordForm,Cambiar contraseña,7
+F_Contrato,VbSir  -  C o n t r a t o   U s u a r i o,ClientesForm,Gestión de clientes,7
+F_Contrato,VbSir  -  C o n t r a t o   U s u a r i o,ExpedientesForm,Gestión de expedientes,7
+F_CorSto,Recambios / Movimientos / Correcci�n de Stock,RecambiosMovimientosForm,,40
+F_CorSto,Recambios / Movimientos / Correcci�n de Stock,ClientesForm,Gestión de clientes,20
+F_CorSto,Recambios / Movimientos / Correcci�n de Stock,ExpedientesForm,Gestión de expedientes,20
+F_CorSto,Recambios / Movimientos / Correcci�n de Stock,OrdenForm,Orden de Reparación,20
+F_CorSto,Recambios / Movimientos / Correcci�n de Stock,UsuariosForm,Gestión de usuarios,20
+F_DatMan,Contabilidad / Informes / Estado de Operaciones / Datos Manuales,RecambiosInformesForm,,10
+F_DatMan,Contabilidad / Informes / Estado de Operaciones / Datos Manuales,TallerInformesForm,,10
+F_DatMan,Contabilidad / Informes / Estado de Operaciones / Datos Manuales,AgendaForm,Agenda de actuaciones,9
+F_DatMan,Contabilidad / Informes / Estado de Operaciones / Datos Manuales,AltaEmpresaForm,Alta de empresa,9
+F_DatMan,Contabilidad / Informes / Estado de Operaciones / Datos Manuales,DiarioForm,Diario de actividad,9
+F_DbGrid,Ayuda,DbExplorerForm,,25
+F_DbGrid2,Ayuda,DbExplorerForm,,25
+F_DifIvApu,Diferencia con I.V.A.,AuditoriaForm,Auditoría,10
+F_DifIvApu,Diferencia con I.V.A.,AltaDocumentoForm,Añadir documento,9
+F_DifIvApu,Diferencia con I.V.A.,CambiarPasswordForm,Cambiar contraseña,9
+F_DifIvApu,Diferencia con I.V.A.,LoginForm,Acceso a LEGYAS,9
+F_Dupabo,Recambios / Movimientos / Duplicar Anulaci�n,RecambiosMovimientosForm,,48
+F_Dupabo,Recambios / Movimientos / Duplicar Anulaci�n,RecambiosAlertasForm,,14
+F_Dupabo,Recambios / Movimientos / Duplicar Anulaci�n,RecambiosArticulosForm,,14
+F_Dupabo,Recambios / Movimientos / Duplicar Anulaci�n,RecambiosInformesForm,,14
+F_Dupabo,Recambios / Movimientos / Duplicar Anulaci�n,RecambiosOtrosForm,,14
+F_E01Est,Almac�n,FacturasForm,Facturación,20
+F_E01Est,Almac�n,RecoveryForm,Recuperación,20
+F_E01Est,Almac�n,ClientesForm,Gestión de clientes,17
+F_E01Est,Almac�n,ExpedientesForm,Gestión de expedientes,17
+F_E01Est,Almac�n,OrdenForm,Orden de Reparación,17
+F_E03Ipi,&A�adir,AltaDocumentoForm,Añadir documento,40
+F_E03Ipi,&A�adir,AuditoriaForm,Auditoría,20
+F_E03Ipi,&A�adir,CambiarPasswordForm,Cambiar contraseña,17
+F_E03Ipi,&A�adir,LoginForm,Acceso a LEGYAS,17
+F_E04cpi,Estad�stica \ Consulta Piezas,RecambiosPropuestaPiezasForm,,14
+F_E04cpi,Estad�stica \ Consulta Piezas,TallerConsultaVehiculoForm,,14
+F_EntAlm,Recambios / Movimientos / Entradas de Almac�n,RecambiosMovimientosForm,,40
+F_EntAlm,Recambios / Movimientos / Entradas de Almac�n,ClientesForm,Gestión de clientes,20
+F_EntAlm,Recambios / Movimientos / Entradas de Almac�n,ExpedientesForm,Gestión de expedientes,20
+F_EntAlm,Recambios / Movimientos / Entradas de Almac�n,OrdenForm,Orden de Reparación,20
+F_EntAlm,Recambios / Movimientos / Entradas de Almac�n,UsuariosForm,Gestión de usuarios,20
+F_EntCen,Recambios / Movimientos / Entradas Intercentro,RecambiosMovimientosForm,,48
+F_EntCen,Recambios / Movimientos / Entradas Intercentro,RecambiosAlertasForm,,14
+F_EntCen,Recambios / Movimientos / Entradas Intercentro,RecambiosArticulosForm,,14
+F_EntCen,Recambios / Movimientos / Entradas Intercentro,RecambiosInformesForm,,14
+F_EntCen,Recambios / Movimientos / Entradas Intercentro,RecambiosOtrosForm,,14
+F_Espera,Cita Previa - Sala de Espera,AgendaForm,Agenda de actuaciones,14
+F_Espera,Cita Previa - Sala de Espera,AltaEmpresaForm,Alta de empresa,14
+F_Espera,Cita Previa - Sala de Espera,DiarioForm,Diario de actividad,14
+F_Espera,Cita Previa - Sala de Espera,PlanCuentasForm,Plan de cuentas,14
+F_Espera,Cita Previa - Sala de Espera,BackupForm,Copias de seguridad,12
+F_ExpConta,Exportaci�n Vbsir a Contaplus,AuditoriaForm,Auditoría,11
+F_ExpConta,Exportaci�n Vbsir a Contaplus,FacturasForm,Facturación,11
+F_ExpConta,Exportaci�n Vbsir a Contaplus,RecoveryForm,Recuperación,11
+F_ExpConta,Exportaci�n Vbsir a Contaplus,AltaDocumentoForm,Añadir documento,10
+F_ExpConta,Exportaci�n Vbsir a Contaplus,CambiarPasswordForm,Cambiar contraseña,10
+F_F01Rec,Recibos Facturas de Recambios,RecambiosAlertasForm,,17
+F_F01Rec,Recibos Facturas de Recambios,RecambiosArticulosForm,,17
+F_F01Rec,Recibos Facturas de Recambios,RecambiosInformesForm,,17
+F_F01Rec,Recibos Facturas de Recambios,RecambiosMovimientosForm,,17
+F_F01Rec,Recibos Facturas de Recambios,RecambiosOtrosForm,,17
+F_F06Man,Facturas / Factura Manual,AsientoManualForm,Asiento manual,20
+F_F06Man,Facturas / Factura Manual,FacturaBorradorForm,Factura (Borrador),20
+F_F06Man,Facturas / Factura Manual,RectificarFacturaForm,Rectificar factura,20
+F_F06Man,Facturas / Factura Manual,FacturasForm,Facturación,17
+F_F06Man,Facturas / Factura Manual,TallerManoObraManualForm,,14
+F_I01Lis,Listado de Inventario,AgendaForm,Agenda de actuaciones,17
+F_I01Lis,Listado de Inventario,AltaEmpresaForm,Alta de empresa,17
+F_I01Lis,Listado de Inventario,DiarioForm,Diario de actividad,17
+F_I01Lis,Listado de Inventario,IvaListadoForm,Libro IVA,17
+F_I01Lis,Listado de Inventario,PlanCuentasForm,Plan de cuentas,17
+F_I02Tom,Toma de Inventario,AgendaForm,Agenda de actuaciones,17
+F_I02Tom,Toma de Inventario,AltaEmpresaForm,Alta de empresa,17
+F_I02Tom,Toma de Inventario,DiarioForm,Diario de actividad,17
+F_I02Tom,Toma de Inventario,PlanCuentasForm,Plan de cuentas,17
+F_I02Tom,Toma de Inventario,BackupForm,Copias de seguridad,14
+F_I04Val,Valoraci�n de Inventario,ClientesForm,Gestión de clientes,29
+F_I04Val,Valoraci�n de Inventario,ExpedientesForm,Gestión de expedientes,29
+F_I04Val,Valoraci�n de Inventario,OrdenForm,Orden de Reparación,29
+F_I04Val,Valoraci�n de Inventario,UsuariosForm,Gestión de usuarios,29
+F_I04Val,Valoraci�n de Inventario,AgendaForm,Agenda de actuaciones,14
+F_login,Form1,LoginForm,Acceso a LEGYAS,20
+F_ModPro,Recambios / Suministro / Modificaci�n de Propuesta,RecambiosPropuestaPiezasForm,,22
+F_ModPro,Recambios / Suministro / Modificaci�n de Propuesta,ClientesForm,Gestión de clientes,20
+F_ModPro,Recambios / Suministro / Modificaci�n de Propuesta,ExpedientesForm,Gestión de expedientes,20
+F_ModPro,Recambios / Suministro / Modificaci�n de Propuesta,OrdenForm,Orden de Reparación,20
+F_ModPro,Recambios / Suministro / Modificaci�n de Propuesta,UsuariosForm,Gestión de usuarios,20
+F_OtVar,Otros / Recambios,RecambiosOtrosForm,,50
+F_OtVar,Otros / Recambios,RecambiosAlertasForm,,20
+F_OtVar,Otros / Recambios,RecambiosArticulosForm,,20
+F_OtVar,Otros / Recambios,RecambiosInformesForm,,20
+F_OtVar,Otros / Recambios,RecambiosMovimientosForm,,20
+F_Pasw,Otros / Recambios / Cambio de Claves,RecambiosCambioClavesForm,,50
+F_Pasw,Otros / Recambios / Cambio de Claves,RecambiosOtrosForm,,33
+F_Pasw,Otros / Recambios / Cambio de Claves,RecambiosAlertasForm,,14
+F_Pasw,Otros / Recambios / Cambio de Claves,RecambiosArticulosForm,,14
+F_Pasw,Otros / Recambios / Cambio de Claves,RecambiosInformesForm,,14
+F_Pedido,Recamios / Ficheros / Pedidos,RecambiosPedidosAcuseForm,,17
+F_PedidoRec,Recambios / Movimientos / Pedidos Recepcionados,RecambiosMovimientosForm,,48
+F_PedidoRec,Recambios / Movimientos / Pedidos Recepcionados,RecambiosPedidosAcuseForm,,29
+F_PedidoRec,Recambios / Movimientos / Pedidos Recepcionados,RecambiosAlertasForm,,14
+F_PedidoRec,Recambios / Movimientos / Pedidos Recepcionados,RecambiosArticulosForm,,14
+F_PedidoRec,Recambios / Movimientos / Pedidos Recepcionados,RecambiosInformesForm,,14
+F_PostV,Otros / Post-Venta,RecambiosOtrosForm,,20
+F_Precio,Recambios / Ficheros / Lista de Precios,RecambiosListaPreciosForm,,50
+F_Precio,Recambios / Ficheros / Lista de Precios,RecambiosPreciosConsolidadosForm,,29
+F_Precio,Recambios / Ficheros / Lista de Precios,RecambiosAlertasForm,,14
+F_Precio,Recambios / Ficheros / Lista de Precios,RecambiosArticulosForm,,14
+F_Precio,Recambios / Ficheros / Lista de Precios,RecambiosInformesForm,,14
+F_PreMul,Recambios / Ficheros / Precios Consolidados,RecambiosPreciosConsolidadosForm,,50
+F_PreMul,Recambios / Ficheros / Precios Consolidados,RecambiosListaPreciosForm,,29
+F_PreMul,Recambios / Ficheros / Precios Consolidados,RecambiosAlertasForm,,14
+F_PreMul,Recambios / Ficheros / Precios Consolidados,RecambiosArticulosForm,,14
+F_PreMul,Recambios / Ficheros / Precios Consolidados,RecambiosInformesForm,,14
+F_PreRec,Recambios / Movimientos / Presupuesto Recambios,RecambiosMovimientosForm,,55
+F_PreRec,Recambios / Movimientos / Presupuesto Recambios,RecambiosAlertasForm,,17
+F_PreRec,Recambios / Movimientos / Presupuesto Recambios,RecambiosArticulosForm,,17
+F_PreRec,Recambios / Movimientos / Presupuesto Recambios,RecambiosInformesForm,,17
+F_PreRec,Recambios / Movimientos / Presupuesto Recambios,RecambiosOtrosForm,,17
+F_ProCli,Recambios / Ficheros / Clientes-Proveedores,RecambiosClientesProveedoresForm,,50
+F_ProCli,Recambios / Ficheros / Clientes-Proveedores,ProveedoresForm,Proveedores,17
+F_ProCli,Recambios / Ficheros / Clientes-Proveedores,RecambiosAlertasForm,,14
+F_ProCli,Recambios / Ficheros / Clientes-Proveedores,RecambiosArticulosForm,,14
+F_ProCli,Recambios / Ficheros / Clientes-Proveedores,RecambiosInformesForm,,14
+F_ProNom,Fichero Raz�n Social,FacturasForm,Facturación,12
+F_ProNom,Fichero Raz�n Social,RecoveryForm,Recuperación,12
+F_ProNom,Fichero Raz�n Social,ClientesForm,Gestión de clientes,11
+F_ProNom,Fichero Raz�n Social,ExpedientesForm,Gestión de expedientes,11
+F_ProNom,Fichero Raz�n Social,OrdenForm,Orden de Reparación,11
+F_RAnula,Recambios / Movimientos / Anulaciones,RecambiosMovimientosForm,,65
+F_RAnula,Recambios / Movimientos / Anulaciones,RecambiosAlertasForm,,20
+F_RAnula,Recambios / Movimientos / Anulaciones,RecambiosArticulosForm,,20
+F_RAnula,Recambios / Movimientos / Anulaciones,RecambiosInformesForm,,20
+F_RAnula,Recambios / Movimientos / Anulaciones,RecambiosOtrosForm,,20
+F_RecePe,Recambios / Movimientos / Recepci�n de Pedidos,RecambiosMovimientosForm,,40
+F_RecePe,Recambios / Movimientos / Recepci�n de Pedidos,RecambiosPedidosAcuseForm,,22
+F_RecePe,Recambios / Movimientos / Recepci�n de Pedidos,ClientesForm,Gestión de clientes,20
+F_RecePe,Recambios / Movimientos / Recepci�n de Pedidos,ExpedientesForm,Gestión de expedientes,20
+F_RecePe,Recambios / Movimientos / Recepci�n de Pedidos,OrdenForm,Orden de Reparación,20
+F_Salcen,Recambios / Movimientos / Salidas Intercentro,RecambiosMovimientosForm,,55
+F_Salcen,Recambios / Movimientos / Salidas Intercentro,RecambiosSalidasATallerForm,,33
+F_Salcen,Recambios / Movimientos / Salidas Intercentro,RecambiosAlertasForm,,17
+F_Salcen,Recambios / Movimientos / Salidas Intercentro,RecambiosArticulosForm,,17
+F_Salcen,Recambios / Movimientos / Salidas Intercentro,RecambiosInformesForm,,17
+F_Salint,Recambios / Movimientos / Salidas Internas,RecambiosMovimientosForm,,55
+F_Salint,Recambios / Movimientos / Salidas Internas,RecambiosSalidasATallerForm,,33
+F_Salint,Recambios / Movimientos / Salidas Internas,RecambiosAlertasForm,,17
+F_Salint,Recambios / Movimientos / Salidas Internas,RecambiosArticulosForm,,17
+F_Salint,Recambios / Movimientos / Salidas Internas,RecambiosInformesForm,,17
+F_SalTal,Recambios / Movimientos / Salidas a Taller,RecambiosMovimientosForm,,44
+F_SalTal,Recambios / Movimientos / Salidas a Taller,RecambiosSalidasATallerForm,,25
+F_SalTal,Recambios / Movimientos / Salidas a Taller,PlaningTallerForm,,12
+F_SalTal,Recambios / Movimientos / Salidas a Taller,RecambiosAlertasForm,,12
+F_SalTal,Recambios / Movimientos / Salidas a Taller,RecambiosArticulosForm,,12
+F_SerGrua,Taller / Servicio de Gr�a,TallerServicioGruaForm,,43
+F_SerGrua,Taller / Servicio de Gr�a,PlaningTallerForm,,12
+F_SerGrua,Taller / Servicio de Gr�a,TallerExpressForm,,12
+F_SerGrua,Taller / Servicio de Gr�a,TallerGarantiasForm,,12
+F_SerGrua,Taller / Servicio de Gr�a,TallerHomeForm,Taller,12
+F_SMS,Otros / Gesti�n SMS,ClientesForm,Gestión de clientes,33
+F_SMS,Otros / Gesti�n SMS,ExpedientesForm,Gestión de expedientes,33
+F_SMS,Otros / Gesti�n SMS,UsuariosForm,Gestión de usuarios,33
+F_SMS,Otros / Gesti�n SMS,RecambiosOtrosForm,,20
+F_SMS,Otros / Gesti�n SMS,FacturasForm,Facturación,17
+F_Suminm,Recambios / Suministro,RecambiosAlertasForm,,25
+F_Suminm,Recambios / Suministro,RecambiosArticulosForm,,25
+F_Suminm,Recambios / Suministro,RecambiosInformesForm,,25
+F_Suminm,Recambios / Suministro,RecambiosMovimientosForm,,25
+F_Suminm,Recambios / Suministro,RecambiosOtrosForm,,25
+F_TabExcel,Contabilidad / Informes / Estado de Operaciones,RecambiosInformesForm,,12
+F_TabExcel,Contabilidad / Informes / Estado de Operaciones,TallerInformesForm,,12
+F_TabExcel,Contabilidad / Informes / Estado de Operaciones,AgendaForm,Agenda de actuaciones,11
+F_TabExcel,Contabilidad / Informes / Estado de Operaciones,AltaEmpresaForm,Alta de empresa,11
+F_TabExcel,Contabilidad / Informes / Estado de Operaciones,DiarioForm,Diario de actividad,11
+F_Tablas,Recambios / Ficheros / Tablas,RecambiosTablasForm,,67
+F_Tablas,Recambios / Ficheros / Tablas,RecambiosAlertasForm,,25
+F_Tablas,Recambios / Ficheros / Tablas,RecambiosArticulosForm,,25
+F_Tablas,Recambios / Ficheros / Tablas,RecambiosInformesForm,,25
+F_Tablas,Recambios / Ficheros / Tablas,RecambiosMovimientosForm,,25
+F_TabVol,Recambios / Ficheros / Tablas,RecambiosTablasForm,,40
+F_TabVol,Recambios / Ficheros / Tablas,RecambiosAlertasForm,,17
+F_TabVol,Recambios / Ficheros / Tablas,RecambiosArticulosForm,,17
+F_TabVol,Recambios / Ficheros / Tablas,RecambiosInformesForm,,17
+F_TabVol,Recambios / Ficheros / Tablas,RecambiosMovimientosForm,,17
+F_TallExp,Taller / Fichero Express,TallerExpressForm,,40
+F_TallExp,Taller / Fichero Express,PlaningTallerForm,,17
+F_TallExp,Taller / Fichero Express,TallerGarantiasForm,,17
+F_TallExp,Taller / Fichero Express,TallerHomeForm,Taller,17
+F_TallExp,Taller / Fichero Express,TallerInformesForm,,17
+F_TallPla,Planing de Taller,PlaningTallerForm,,40
+F_TallPla,Planing de Taller,TallerExpressForm,,17
+F_TallPla,Planing de Taller,TallerGarantiasForm,,17
+F_TallPla,Planing de Taller,TallerHomeForm,Taller,17
+F_TallPla,Planing de Taller,TallerInformesForm,,17
+F_TallSeg,Relaci�n de Seguros,ClientesForm,Gestión de clientes,25
+F_TallSeg,Relaci�n de Seguros,ExpedientesForm,Gestión de expedientes,25
+F_TallSeg,Relaci�n de Seguros,OrdenForm,Orden de Reparación,25
+F_TallSeg,Relaci�n de Seguros,UsuariosForm,Gestión de usuarios,25
+F_TallSeg,Relaci�n de Seguros,AgendaForm,Agenda de actuaciones,12
+F_Trans,S  I  R  B  A  S  E  S,AuditoriaForm,Auditoría,11
+F_Trans,S  I  R  B  A  S  E  S,AltaDocumentoForm,Añadir documento,10
+F_Trans,S  I  R  B  A  S  E  S,CambiarPasswordForm,Cambiar contraseña,10
+F_Trans,S  I  R  B  A  S  E  S,LoginForm,Acceso a LEGYAS,10
+F_usuario,Autenticaci�n de usuarios,UsuariosForm,Gestión de usuarios,50
+F_usuario,Autenticaci�n de usuarios,ClientesForm,Gestión de clientes,29
+F_usuario,Autenticaci�n de usuarios,ExpedientesForm,Gestión de expedientes,29
+F_usuario,Autenticaci�n de usuarios,OrdenForm,Orden de Reparación,29
+F_usuario,Autenticaci�n de usuarios,AltaUsuarioForm,Usuario,17
+F_Vtasm,Recambios / Movimientos / Ventas de Mostrador,RecambiosMovimientosForm,,48
+F_Vtasm,Recambios / Movimientos / Ventas de Mostrador,RecambiosAlertasForm,,14
+F_Vtasm,Recambios / Movimientos / Ventas de Mostrador,RecambiosArticulosForm,,14
+F_Vtasm,Recambios / Movimientos / Ventas de Mostrador,RecambiosInformesForm,,14
+F_Vtasm,Recambios / Movimientos / Ventas de Mostrador,RecambiosOtrosForm,,14
+T01_GVeh,TALLER -> VEH�CULOS -> GESTI�N DE VEH�CULOS,ClientesForm,Gestión de clientes,38
+T01_GVeh,TALLER -> VEH�CULOS -> GESTI�N DE VEH�CULOS,ExpedientesForm,Gestión de expedientes,38
+T01_GVeh,TALLER -> VEH�CULOS -> GESTI�N DE VEH�CULOS,UsuariosForm,Gestión de usuarios,38
+T01_GVeh,TALLER -> VEH�CULOS -> GESTI�N DE VEH�CULOS,OrdenForm,Orden de Reparación,22
+T01_GVeh,TALLER -> VEH�CULOS -> GESTI�N DE VEH�CULOS,PlaningTallerForm,,12
+T01_GVeh-SinSiniest,TALLER -> VEH�CULOS -> GESTI�N DE VEH�CULOS,ClientesForm,Gestión de clientes,30
+T01_GVeh-SinSiniest,TALLER -> VEH�CULOS -> GESTI�N DE VEH�CULOS,ExpedientesForm,Gestión de expedientes,30
+T01_GVeh-SinSiniest,TALLER -> VEH�CULOS -> GESTI�N DE VEH�CULOS,UsuariosForm,Gestión de usuarios,30
+T01_GVeh-SinSiniest,TALLER -> VEH�CULOS -> GESTI�N DE VEH�CULOS,OrdenForm,Orden de Reparación,18
+T01_GVeh-SinSiniest,TALLER -> VEH�CULOS -> GESTI�N DE VEH�CULOS,PlaningTallerForm,,10
+T02_Cons,TALLER -> VEHICULOS -> CONSULTA VEH. E.,TallerVehiculosForm,,48
+T02_Cons,TALLER -> VEHICULOS -> CONSULTA VEH. E.,TallerConsultaVehiculoForm,,29
+T02_Cons,TALLER -> VEHICULOS -> CONSULTA VEH. E.,PlaningTallerForm,,14
+T02_Cons,TALLER -> VEHICULOS -> CONSULTA VEH. E.,TallerExpressForm,,14
+T02_Cons,TALLER -> VEHICULOS -> CONSULTA VEH. E.,TallerGarantiasForm,,14
+T03_CSit,TALLER -> VEHICULOS -> CONSULTA SITUACION VEHICULO,TallerConsultaVehiculoForm,,50
+T03_CSit,TALLER -> VEHICULOS -> CONSULTA SITUACION VEHICULO,TallerSituacionVehiculoForm,,50
+T03_CSit,TALLER -> VEHICULOS -> CONSULTA SITUACION VEHICULO,TallerVehiculosForm,,48
+T03_CSit,TALLER -> VEHICULOS -> CONSULTA SITUACION VEHICULO,PlaningTallerForm,,14
+T03_CSit,TALLER -> VEHICULOS -> CONSULTA SITUACION VEHICULO,TallerExpressForm,,14
+T04_HInt,TALLER -> VEHICULOS -> CONSULTA HISTORICO INTERVENCIONES,TallerHistoricoIntervencionesForm,,50
+T04_HInt,TALLER -> VEHICULOS -> CONSULTA HISTORICO INTERVENCIONES,TallerVehiculosForm,,48
+T04_HInt,TALLER -> VEHICULOS -> CONSULTA HISTORICO INTERVENCIONES,TallerConsultaVehiculoForm,,29
+T04_HInt,TALLER -> VEHICULOS -> CONSULTA HISTORICO INTERVENCIONES,PlaningTallerForm,,14
+T04_HInt,TALLER -> VEHICULOS -> CONSULTA HISTORICO INTERVENCIONES,TallerExpressForm,,14
+T05_VDir,TALLER -> VEHICULOS -> VENTA DIR.,TallerVehiculosForm,,55
+T05_VDir,TALLER -> VEHICULOS -> VENTA DIR.,PlaningTallerForm,,17
+T05_VDir,TALLER -> VEHICULOS -> VENTA DIR.,TallerExpressForm,,17
+T05_VDir,TALLER -> VEHICULOS -> VENTA DIR.,TallerGarantiasForm,,17
+T05_VDir,TALLER -> VEHICULOS -> VENTA DIR.,TallerHomeForm,Taller,17
+T06_Oper,TALLER -> OPERARIOS -> GESTION OPERARIOS,TallerOperariosForm,,65
+T06_Oper,TALLER -> OPERARIOS -> GESTION OPERARIOS,PlaningTallerForm,,20
+T06_Oper,TALLER -> OPERARIOS -> GESTION OPERARIOS,TallerExpressForm,,20
+T06_Oper,TALLER -> OPERARIOS -> GESTION OPERARIOS,TallerGarantiasForm,,20
+T06_Oper,TALLER -> OPERARIOS -> GESTION OPERARIOS,TallerHomeForm,Taller,20
+T07_mno1,TALLER -> OPERARIOS -> CONTROL MANO OBRA AUTOMATICO,TallerOperariosForm,,44
+T07_mno1,TALLER -> OPERARIOS -> CONTROL MANO OBRA AUTOMATICO,TallerManoObraAutoForm,,38
+T07_mno1,TALLER -> OPERARIOS -> CONTROL MANO OBRA AUTOMATICO,TallerManoObraManualForm,,38
+T07_mno1,TALLER -> OPERARIOS -> CONTROL MANO OBRA AUTOMATICO,TallerControlFichajeForm,,25
+T07_mno1,TALLER -> OPERARIOS -> CONTROL MANO OBRA AUTOMATICO,TallerControlOperarioForm,,25
+T08_mno2,TALLER -> OPERARIOS -> CONTROL MANO OBRA MANUAL,TallerManoObraManualForm,,57
+T08_mno2,TALLER -> OPERARIOS -> CONTROL MANO OBRA MANUAL,TallerOperariosForm,,44
+T08_mno2,TALLER -> OPERARIOS -> CONTROL MANO OBRA MANUAL,TallerManoObraAutoForm,,38
+T08_mno2,TALLER -> OPERARIOS -> CONTROL MANO OBRA MANUAL,TallerControlFichajeForm,,25
+T08_mno2,TALLER -> OPERARIOS -> CONTROL MANO OBRA MANUAL,TallerControlOperarioForm,,25
+T09_Bono,TALLER -> OPERARIOS -> ACTUALIZACION BONO DIARIO,TallerBonoDiarioForm,,60
+T09_Bono,TALLER -> OPERARIOS -> ACTUALIZACION BONO DIARIO,TallerOperariosForm,,55
+T09_Bono,TALLER -> OPERARIOS -> ACTUALIZACION BONO DIARIO,DiarioContableForm,Diario contable,17
+T09_Bono,TALLER -> OPERARIOS -> ACTUALIZACION BONO DIARIO,PlaningTallerForm,,17
+T09_Bono,TALLER -> OPERARIOS -> ACTUALIZACION BONO DIARIO,TallerExpressForm,,17
+T10_FhOp,TALLER -> OPERARIOS -> CONTROL FICHAJE OPERARIO,TallerOperariosForm,,44
+T10_FhOp,TALLER -> OPERARIOS -> CONTROL FICHAJE OPERARIO,TallerControlFichajeForm,,43
+T10_FhOp,TALLER -> OPERARIOS -> CONTROL FICHAJE OPERARIO,TallerControlOperarioForm,,43
+T10_FhOp,TALLER -> OPERARIOS -> CONTROL FICHAJE OPERARIO,PlaningTallerForm,,12
+T10_FhOp,TALLER -> OPERARIOS -> CONTROL FICHAJE OPERARIO,TallerExpressForm,,12
+T11_CLOp,TALLER -> OPERARIOS -> CONTROL OPERARIO,TallerControlOperarioForm,,60
+T11_CLOp,TALLER -> OPERARIOS -> CONTROL OPERARIO,TallerOperariosForm,,55
+T11_CLOp,TALLER -> OPERARIOS -> CONTROL OPERARIO,TallerControlFichajeForm,,33
+T11_CLOp,TALLER -> OPERARIOS -> CONTROL OPERARIO,PlaningTallerForm,,17
+T11_CLOp,TALLER -> OPERARIOS -> CONTROL OPERARIO,TallerExpressForm,,17
+T14_Bare,TALLER -> BAREMO DE OPERACIONES,TallerBaremoOperacionesForm,,60
+T14_Bare,TALLER -> BAREMO DE OPERACIONES,PlaningTallerForm,,17
+T14_Bare,TALLER -> BAREMO DE OPERACIONES,TallerExpressForm,,17
+T14_Bare,TALLER -> BAREMO DE OPERACIONES,TallerGarantiasForm,,17
+T14_Bare,TALLER -> BAREMO DE OPERACIONES,TallerHomeForm,Taller,17
+T15_Gord,TALLER / ORDENES DE REPARACI�N / GESTI�N DE ORDENES,ClientesForm,Gestión de clientes,38
+T15_Gord,TALLER / ORDENES DE REPARACI�N / GESTI�N DE ORDENES,ExpedientesForm,Gestión de expedientes,38
+T15_Gord,TALLER / ORDENES DE REPARACI�N / GESTI�N DE ORDENES,OrdenForm,Orden de Reparación,38
+T15_Gord,TALLER / ORDENES DE REPARACI�N / GESTI�N DE ORDENES,UsuariosForm,Gestión de usuarios,38
+T15_Gord,TALLER / ORDENES DE REPARACI�N / GESTI�N DE ORDENES,OrdenesReparacionForm,,12
+T16_IOrd,Taller / Ordenes de Reparaci�n / Imputacion de Operaciones,OrdenForm,Orden de Reparación,33
+T16_IOrd,Taller / Ordenes de Reparaci�n / Imputacion de Operaciones,TallerBaremoOperacionesForm,,22
+T16_IOrd,Taller / Ordenes de Reparaci�n / Imputacion de Operaciones,TallerImputacionOrdenForm,,22
+T16_IOrd,Taller / Ordenes de Reparaci�n / Imputacion de Operaciones,ClientesForm,Gestión de clientes,20
+T16_IOrd,Taller / Ordenes de Reparaci�n / Imputacion de Operaciones,ExpedientesForm,Gestión de expedientes,20
+T17_ValO,VALORACION ORDEN,TallerValoracionOrdenForm,,40
+T17_ValO,VALORACION ORDEN,OrdenLauncherForm,Órdenes,17
+T17_ValO,VALORACION ORDEN,TallerAnularOrdenForm,,17
+T17_ValO,VALORACION ORDEN,TallerImputacionOrdenForm,,17
+T17_ValO,VALORACION ORDEN,OrdenForm,Orden de Reparación,14
+T19_AnuF,ANULAR ORDEN,TallerAnularOrdenForm,,40
+T19_AnuF,ANULAR ORDEN,OrdenLauncherForm,Órdenes,17
+T19_AnuF,ANULAR ORDEN,TallerImputacionOrdenForm,,17
+T19_AnuF,ANULAR ORDEN,TallerValoracionOrdenForm,,17
+T19_AnuF,ANULAR ORDEN,BuscadorGlobalForm,Buscador global (Ctrl+F),14
+T21_ValC,VALORAR ORDEN AL COSTO,OrdenLauncherForm,Órdenes,12
+T21_ValC,VALORAR ORDEN AL COSTO,TallerAnularOrdenForm,,12
+T21_ValC,VALORAR ORDEN AL COSTO,TallerImputacionOrdenForm,,12
+T21_ValC,VALORAR ORDEN AL COSTO,TallerValoracionOrdenForm,,12
+T21_ValC,VALORAR ORDEN AL COSTO,OrdenForm,Orden de Reparación,11
+T23_BFac,Buscar Documento - Factura,FacturaBorradorForm,Factura (Borrador),20
+T23_BFac,Buscar Documento - Factura,RectificarFacturaForm,Rectificar factura,20
+T23_BFac,Buscar Documento - Factura,AltaDocumentoForm,Añadir documento,14
+T31_InfC,Informes Contabilidad,RecambiosInformesForm,,20
+T31_InfC,Informes Contabilidad,TallerInformesForm,,20
+T40_FMan,"Texto Factura Taller, Composicion Manual",TallerManoObraManualForm,,25
+T40_FMan,"Texto Factura Taller, Composicion Manual",AsientoManualForm,Asiento manual,14
+T40_FMan,"Texto Factura Taller, Composicion Manual",FacturaBorradorForm,Factura (Borrador),14
+T40_FMan,"Texto Factura Taller, Composicion Manual",PlaningTallerForm,,14
+T40_FMan,"Texto Factura Taller, Composicion Manual",RectificarFacturaForm,Rectificar factura,14
+T41_AnF2,ANULAR FACTURA,FacturaBorradorForm,Factura (Borrador),20
+T41_AnF2,ANULAR FACTURA,RectificarFacturaForm,Rectificar factura,20
+T41_AnF2,ANULAR FACTURA,TallerAnularOrdenForm,,17
+T50_FhAu,TALLER -> OPERARIOS -> FICHAJES EN CURSO,TallerFichajesEnCursoForm,,57
+T50_FhAu,TALLER -> OPERARIOS -> FICHAJES EN CURSO,TallerOperariosForm,,44
+T50_FhAu,TALLER -> OPERARIOS -> FICHAJES EN CURSO,PlaningTallerForm,,12
+T50_FhAu,TALLER -> OPERARIOS -> FICHAJES EN CURSO,TallerExpressForm,,12
+T50_FhAu,TALLER -> OPERARIOS -> FICHAJES EN CURSO,TallerGarantiasForm,,12

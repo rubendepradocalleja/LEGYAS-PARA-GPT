@@ -1,0 +1,145 @@
+VB6_Form,Caption,Module,SuggestedForm,Status,Score
+A001_T_GesVeh,TALLER -> VEHÍCULOS -> GESTIÓN DE VEHÍCULOS,,,Pendiente,0
+A002_F_T_Consultas,TALLER -> VEHICULOS -> CONSULTA VEH. E.,,,Pendiente,0
+A003_CSituVeh,TALLER -> VEHICULOS -> CONSULTA SITUACION VEHICULO,,,Pendiente,0
+A004_HInterv,TALLER -> VEHICULOS -> CONSULTA HISTORICO INTERVENCIONES,,,Pendiente,0
+A005_VDirectas,TALLER -> VEHICULOS -> VENTA DIR.,,,Pendiente,0
+A006_Operarios,TALLER -> OPERARIOS -> GESTION OPERARIOS,,,Pendiente,0
+A007_CManoObra,TALLER -> OPERARIOS -> CONTROL MANO OBRA AUTOMATICO,,,Pendiente,0
+A008_CManoObra,TALLER -> OPERARIOS -> CONTROL MANO OBRA MANUAL,,,Pendiente,0
+A009_BonoDia,TALLER -> OPERARIOS -> ACTUALIZACION BONO DIARIO,,,Pendiente,0
+A010_F_FichOp,TALLER -> OPERARIOS -> CONTROL FICHAJE OPERARIO,,,Pendiente,0
+A011_CtrlOper,TALLER -> OPERARIOS -> CONTROL OPERARIO,,,Pendiente,0
+A012_13,S.Expres ( Horas Hacturadas ),,,Pendiente,0
+A014_Baremo,TALLER -> BAREMO DE OPERACIONES,,,Pendiente,0
+A015_GOrdenes,TALLER / ORDENES DE REPARACIÓN / GESTIÓN DE ORDENES,,,Pendiente,0
+A016_IOrdenes,Taller / Ordenes de Reparación / Imputacion de Operaciones,,,Pendiente,0
+A017_Valorar_Or,VALORACION ORDEN,,,Pendiente,0
+A018_FSD_Or,"Facturar, Simulacion & Duplicacion",,,Pendiente,0
+A019_AnularF,ANULAR ORDEN,,,Pendiente,0
+A020_Confi_Presup,CONFIRMAR PRESUPUESTO,,,Pendiente,0
+A021_ValCosto,VALORAR ORDEN AL COSTO,,,Pendiente,0
+A023_BuscaFac,Buscar Documento - Factura,,,Pendiente,0
+A030_Conta_Cierre,Cierre Contabilidad,,,Pendiente,0
+A031_Inf_Conta,Informes Contabilidad,,,Pendiente,0
+A040_FCompo_Manual,"Texto Factura Taller, Composicion Manual",,,Pendiente,0
+A041_AnularF2,ANULAR FACTURA,,,Pendiente,0
+A042_TabGC,Tablas GestiCom,,,Pendiente,0
+A050_F_FichAu,TALLER -> OPERARIOS -> FICHAJES EN CURSO,,,Pendiente,0
+FCO_Inte,Otros / Contabilidad / Integración Contable,,,Pendiente,0
+FCO_INTE2,Otros / Contabilidad / Integración Contable,,,Pendiente,0
+FCO_Tras,Otros / Contabilidad,,,Pendiente,0
+FC_Apun,Contabilidad / Apuntes / Gestión de Apuntes,,,Pendiente,0
+FC_BalFor,Ver Informe,,,Pendiente,0
+FC_CopCB,OTROS / CONTABILIDAD,,,Pendiente,0
+FC_Cuentas,Contabilidad / Ficheros / Cuentas / Gestión de Cuentas,,,Pendiente,0
+FC_Empre,Contabilidad / Ficheros / Empresas,,,Pendiente,0
+FC_FicVar,Porcentajes Previsión por Antiguedad,,,Pendiente,0
+FC_Infor,Contabilidad,,,Pendiente,0
+FC_Iva01,Contabilidad / I.V.A. / Gestión de Ficheros,,,Pendiente,0
+FC_Iva02,&Nif Cliente,,,Pendiente,0
+FC_Iva03,&Generar Fichero,,,Pendiente,0
+FC_ParPen,Contabilidad / Ctas. Terceros / Gestión Partidas Pendientes,,,Pendiente,0
+FC_TerInf,Ver Informe,,,Pendiente,0
+FC_TransCo,Otros / Contabilidad,,,Pendiente,0
+FI_Albaran,Recambios / Informes,,,Pendiente,0
+FI_Anamenfa,Recambios / Informes / Ventas Mensuales Clientes,,,Pendiente,0
+FI_GenerInf,Recambios / Informes / Generador de Informes,,,Pendiente,0
+FI_Grado,Recambios / Alertas,,,Pendiente,0
+FI_Improved,Recambios / Informes / Clientes-Proveedores,,,Pendiente,0
+FI_INFOR,Recambios / Informes,,,Pendiente,0
+FI_Listacod,Recambios / Informes,,,Pendiente,0
+FI_Moveref,Recambios / Informes,,,Pendiente,0
+FI_SAP,Recambios / Informes,,,Pendiente,0
+FI_TINF,Taller / Informes,,,Pendiente,0
+FrmSpla,FrmSpla.frx,,,Pendiente,0
+FT_GAbono,Taller / Proceso de Garantías,,,Pendiente,0
+FT_Garan,Taller / Proceso Garantías,,,Pendiente,0
+FT_SolGar,Taller / Proceso de Garantías,,,Pendiente,0
+F_AcusePed,Recambios / Ficheros / Pedidos / Acuse Pedidos,,,Pendiente,0
+F_AcusePed2,Recambios / Ficheros / Pedidos / Acuse Pedidos EP0093,,,Pendiente,0
+F_Articu,Recambios / Ficheros / Artículos,,,Pendiente,0
+F_Aviso,¡ ¡ ¡  AVISO  ! ! !,,,Pendiente,0
+F_B01ban,Recibos \ Bancos,,,Pendiente,0
+F_B02rec,Recibos \ Gestión Recibos,,,Pendiente,0
+F_B03gen,Recibos \ Recibos \ Generar Operación Concepto,,,Pendiente,0
+F_B04iba,Visualizar Informe,,,Pendiente,0
+F_B05emi,Recibos \ Recibos \ Emisión de Recibos,,,Pendiente,0
+F_B06dis,Recibos \ Recibos \  Emisión Fichero a Disco,,,Pendiente,0
+F_B07his,Recibos \ Histórico \ Histórico Consulta,,,Pendiente,0
+F_B08bcl,Aceptar,,,Pendiente,0
+F_B09con,Recibos \ Conceptos,,,Pendiente,0
+F_B10soc,Recibos \ Sociedad,,,Pendiente,0
+F_BajaG,Recambios / Ficheros / Baja Global de Artículos,,,Pendiente,0
+F_CamMar,Otros / Recambios / Campañas-Fam.Marketing,,,Pendiente,0
+F_CanalGes,Otros / Canal Auto / Gestión Propuestas,,,Pendiente,0
+F_CanalPro,Otros / Stock Azeler / Propuesta Piezas,,,Pendiente,0
+F_CierA,Recambios / Cierres / Anual,,,Pendiente,0
+F_CierM,Recambios / Cierres / Mensual,,,Pendiente,0
+F_Citas,Planificador de Citas VBSIR,,,Pendiente,0
+F_ConArt,Fichero Artículos,,,Pendiente,0
+F_Consul,Fichero de Proveedores-Clientes,,,Pendiente,0
+F_Contrato,VbSir  -  C o n t r a t o   U s u a r i o,,,Pendiente,0
+F_CorSto,Recambios / Movimientos / Corrección de Stock,,,Pendiente,0
+F_DatMan,Contabilidad / Informes / Estado de Operaciones / Datos Manuales,,,Pendiente,0
+F_DbGrid,Ayuda,,,Pendiente,0
+F_DbGrid2,Ayuda,,,Pendiente,0
+F_Descarga,Programa Descarga VBSIR,,,Pendiente,0
+F_DifIvApu,Diferencia con I.V.A.,,,Pendiente,0
+F_DtoCPC,Impuestos ......................,,,Pendiente,0
+F_Dupabo,Recambios / Movimientos / Duplicar Anulación,,,Pendiente,0
+F_E01Est,Almacén,,,Pendiente,0
+F_E02Ita,General,,,Pendiente,0
+F_E03Ipi,&Añadir,,,Pendiente,0
+F_E04cpi,Estadística \ Consulta Piezas,,,Pendiente,0
+F_E05uti,Aceptar,,,Pendiente,0
+F_EntAlm,Recambios / Movimientos / Entradas de Almacén,,,Pendiente,0
+F_EntCen,Recambios / Movimientos / Entradas Intercentro,,,Pendiente,0
+F_Envio_Speeder,ENVIO SPEEDER,,,Pendiente,0
+F_Espera,Cita Previa - Sala de Espera,,,Pendiente,0
+F_ExpConta,Exportación Vbsir a Contaplus,,,Pendiente,0
+F_F01Rec,Recibos Facturas de Recambios,,,Pendiente,0
+F_F02Tal,F2,,,Pendiente,0
+F_F03Agr,F2,,,Pendiente,0
+F_F04lin,&Modificar,,,Pendiente,0
+F_F05Res,ACEPTAR,,,Pendiente,0
+F_F06Man,Facturas / Factura Manual,,,Pendiente,0
+F_I01Lis,Listado de Inventario,,,Pendiente,0
+F_I02Tom,Toma de Inventario,,,Pendiente,0
+F_I03Rot,Inventarios Rotativos,,,Pendiente,0
+F_I04Val,Valoración de Inventario,,,Pendiente,0
+F_Info,Form1,,,Pendiente,0
+F_login,Form1,,,Pendiente,0
+F_Lopd,Form1,,,Pendiente,0
+F_Mail,&Aceptar,,,Pendiente,0
+F_Menus,Form1,,,Pendiente,0
+F_ModPro,Recambios / Suministro / Modificación de Propuesta,,,Pendiente,0
+F_OtVar,Otros / Recambios,,,Pendiente,0
+F_Pasw,Otros / Recambios / Cambio de Claves,,,Pendiente,0
+F_Pedido,Recamios / Ficheros / Pedidos,,,Pendiente,0
+F_PedidoRec,Recambios / Movimientos / Pedidos Recepcionados,,,Pendiente,0
+F_PostV,Otros / Post-Venta,,,Pendiente,0
+F_Precio,Recambios / Ficheros / Lista de Precios,,,Pendiente,0
+F_PreMul,Recambios / Ficheros / Precios Consolidados,,,Pendiente,0
+F_PreRec,Recambios / Movimientos / Presupuesto Recambios,,,Pendiente,0
+F_ProCli,Recambios / Ficheros / Clientes-Proveedores,,,Pendiente,0
+F_Pronom,Fichero Razón Social,,,Pendiente,0
+F_RAnula,Recambios / Movimientos / Anulaciones,,,Pendiente,0
+F_RecePe,Recambios / Movimientos / Recepción de Pedidos,,,Pendiente,0
+F_Salcen,Recambios / Movimientos / Salidas Intercentro,,,Pendiente,0
+F_Salint,Recambios / Movimientos / Salidas Internas,,,Pendiente,0
+F_SalTal,Recambios / Movimientos / Salidas a Taller,,,Pendiente,0
+F_SerGrua,Taller / Servicio de Grúa,,,Pendiente,0
+F_SMS,Otros / Gestión SMS,,,Pendiente,0
+F_Suminm,Recambios / Suministro,,,Pendiente,0
+F_TabExcel,Contabilidad / Informes / Estado de Operaciones,,,Pendiente,0
+F_Tablas,Recambios / Ficheros / Tablas,,,Pendiente,0
+F_TabVol,Recambios / Ficheros / Tablas,,,Pendiente,0
+F_TallExp,Taller / Fichero Express,,,Pendiente,0
+F_TallExp2,Clave,,,Pendiente,0
+F_TallPla,Planing de Taller,,,Pendiente,0
+F_TallSeg,Relación de Seguros,,,Pendiente,0
+F_Trans,S  I  R  B  A  S  E  S,,,Pendiente,0
+F_usuario,Autenticación de usuarios,,,Pendiente,0
+F_Vtasm,Recambios / Movimientos / Ventas de Mostrador,,,Pendiente,0
+MDIForm1,,,,Pendiente,0
